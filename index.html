@@ -143,10 +143,7 @@ input,select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;b
   <button class="active" data-page="command"><span class="ico">✦</span>Command Center</button>
   <button data-page="overview"><span class="ico">◈</span>Executive Overview</button>
   <button data-page="sales"><span class="ico">▥</span>Sales Performance</button>
-  <div class="nav-submenu" id="salesSubmenu">
-   <button type="button" data-sales-tab="performance"><span class="subdot"></span>My Performance</button>
-   <button type="button" data-sales-tab="workflow"><span class="subdot"></span>Weekly Workflow</button>
-  </div>
+  <button data-page="sales-workflow"><span class="ico">▤</span>Weekly Workflow</button>
   <button data-page="trends"><span class="ico">⌁</span>Performance Trends</button>
   
   <button data-page="proof"><span class="ico">✓</span>Contact Proof Review</button>
@@ -1069,10 +1066,11 @@ $("drawerBack").addEventListener("click",e=>{if(e.target===$("drawerBack"))close
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer()});
 function navigate(p){if(activeAccess.role==="sales"&&!(["sales","trends"].includes(p)))p="sales";closeDrawer();document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));$("page-"+p).classList.add("active");document.querySelectorAll(".sidebar button[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===p));$("pageTitle").textContent=TITLES[p][0];$("pageSubtitle").textContent=TITLES[p][1];renderPage(p)}
 document.querySelector(".sidebar").addEventListener("click",e=>{
- let sub=e.target.closest("button[data-sales-tab]");
- if(sub){e.preventDefault();if(activeAccess.role==="sales"||activeAccess.role==="leader"){navigate("sales");setSalesSubtab(sub.dataset.salesTab);document.querySelectorAll("#salesSubmenu button").forEach(x=>x.classList.toggle("active",x===sub));}return}
  let b=e.target.closest("button[data-page]");
- if(b){navigate(b.dataset.page);if(b.dataset.page==="sales"){setSalesSubtab("performance");document.querySelectorAll("#salesSubmenu button").forEach(x=>x.classList.toggle("active",x.dataset.salesTab==="performance"));}}
+ if(!b)return;
+ if(b.dataset.page==="sales-workflow"){navigate("sales");setSalesSubtab("workflow");document.querySelectorAll(".sidebar button[data-page]").forEach(x=>x.classList.toggle("active",x===b));return}
+ navigate(b.dataset.page);
+ if(b.dataset.page==="sales")setSalesSubtab("performance");
 });
 
 function renderTrends(){renderDaily();renderMonthly();renderAnnual();renderResponseTimes()}
@@ -1601,7 +1599,7 @@ async function enterAccess(){
   $("salesPageHeading").textContent=role==="leader"?"Sales Performance":"My Dashboard";
   $("salesPageSubheading").textContent=role==="leader"?"Review each sales owner's active customers, status movement and commission in one place.":"Your personal workspace: performance, activity progress, targets and commission.";
   const navs=[...document.querySelectorAll(".sidebar button[data-page]")];
-  navs.forEach(b=>{const allowed=role==="leader"||["sales","trends"].includes(b.dataset.page);b.classList.toggle("access-hidden",!allowed)});
+  navs.forEach(b=>{const allowed=role==="leader"||["sales","sales-workflow","trends"].includes(b.dataset.page);b.classList.toggle("access-hidden",!allowed)});
   ["#trendTabs","#trend-daily","#trend-monthly","#trend-quarterly","#trend-annual"].forEach(sel=>{let el=document.querySelector(sel);if(el)el.classList.remove("access-hidden")});
   $("wfTeamPanel").classList.toggle("access-hidden",role!=="leader");
   $("wfSubmissionPanel").classList.toggle("access-hidden",role==="leader");
@@ -1685,7 +1683,7 @@ async function init(){
    // Reuse the authenticated session without asking the user to enter credentials again.
    const role=profile.role==="leader"?"leader":"sales",owner=salesShort(profile.sales_name||"");activeAccess={role,sales:salesShort(owner)};$("fxRateWrap").classList.toggle("access-hidden",role!=="leader");if(role==="leader")await loadFxRate();
    $("accessGate").classList.add("access-hidden");$("accessPill").textContent=role==="leader"?"LEADER ACCESS":"SALES ACCESS · "+owner.toUpperCase();$("fxRateWrap").classList.toggle("access-hidden",role!=="leader");if(role==="leader")await loadFxRate();$("salesPageHeading").textContent=role==="leader"?"Sales Performance":"My Dashboard";$("salesPageSubheading").textContent=role==="leader"?"Review each sales owner's active customers, status movement and commission in one place.":"Your personal dashboard: customer progress, activation, targets and commission.";
-   document.querySelectorAll(".sidebar button[data-page]").forEach(b=>b.classList.toggle("access-hidden",role!=="leader"&&!["sales","trends"].includes(b.dataset.page)));
+   document.querySelectorAll(".sidebar button[data-page]").forEach(b=>b.classList.toggle("access-hidden",role!=="leader"&&!["sales","sales-workflow","trends"].includes(b.dataset.page)));
    ["#trendTabs","#trend-daily","#trend-monthly","#trend-quarterly","#trend-annual"].forEach(sel=>{let el=document.querySelector(sel);if(el)el.classList.remove("access-hidden")});$("wfTeamPanel").classList.toggle("access-hidden",role!=="leader");$("wfSubmissionPanel").classList.toggle("access-hidden",role==="leader");document.querySelector("#page-sales .pagehead .filters").classList.toggle("access-hidden",role==="sales");
    if(role==="sales"){ $("salesStatusSelect").value=encodeURIComponent(owner);$("salesStatusSelect").disabled=true;wfFillSales();$("wfSales").value=owner;$("wfSales").disabled=true;navigate("sales");setSalesSubtab("performance");}else navigate("command");renderAll();await wfRefreshTeamCloud($("wfMonth").value);wfRender();renderResponseTimes();
   }else{await supabaseClient.auth.signOut()}}
