@@ -122,6 +122,49 @@ input,select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;b
 .access-gate{position:fixed;inset:0;z-index:9999;background:linear-gradient(135deg,#17172f,#37306f 65%,#6655d9);display:grid;place-items:center;padding:20px}.access-card{width:min(440px,100%);background:#fff;border-radius:22px;padding:28px;box-shadow:0 24px 80px #0d0b2b66}.access-brand{display:flex;align-items:center;gap:12px;margin-bottom:22px}.access-mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#c7b6ff,#7759d9);display:grid;place-items:center;font-weight:900;color:#251d48}.access-card h1{font-size:22px;margin:0 0 6px;letter-spacing:-.04em}.access-card p{color:#7b819b;font-size:12px;line-height:1.6;margin:0 0 20px}.access-card label{display:block;font-size:11px;font-weight:750;color:#555a75;margin:13px 0 6px}.access-card select{width:100%}.access-card .access-note{font-size:10px;color:#8b90a5;background:#f5f6fb;border-radius:10px;padding:10px;margin-top:15px}.access-actions{display:flex;gap:9px;margin-top:18px}.access-actions button{flex:1}.access-hidden{display:none!important}.access-pill{font-size:10px;font-weight:800;border-radius:20px;padding:7px 10px;background:#efecff;color:#5a48ad}.logout-btn{background:#fff!important;color:#625b7d!important;border:1px solid var(--line)!important}
 @media(max-width:800px){.access-card{padding:22px}}
 
+
+.wf-item-list{display:grid;gap:10px;margin:10px 0}.wf-item-card{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fcfcff}.wf-item-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}.wf-rich-editor{min-height:84px;border:1px solid var(--line);border-radius:9px;padding:10px;background:#fff;font-size:11px;line-height:1.5;outline:none}.wf-rich-editor:empty:before{content:attr(data-placeholder);color:#a0a4b6}.wf-rich-editor img{max-width:180px;max-height:140px;display:inline-block;border-radius:7px;margin:4px}.wf-item-card select{min-width:170px}.wf-item-remove{background:transparent!important;color:#a35b6b!important;border:1px solid #f0dce1!important;padding:6px 9px!important;font-size:10px}.wf-report-btn{padding:6px 10px;font-size:10px}.wf-progress-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}.wf-progress-card strong{font-size:11px}.wf-progress-card .wf-big{font-size:21px;font-weight:850;margin:7px 0}.wf-bar{height:8px;background:#edf0f6;border-radius:99px;overflow:hidden}.wf-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#7668df,#39bda5)}.report-modal-back{display:none;position:fixed;inset:0;z-index:10000;background:#17172f88;align-items:center;justify-content:center;padding:20px}.report-modal-back.open{display:flex}.report-modal{width:min(900px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:18px;padding:20px;box-shadow:0 24px 80px #10102b55}.wf-report-section{border-top:1px solid var(--line);padding:14px 0}.wf-report-item{padding:10px 12px;background:#f8f8fc;border:1px solid var(--line);border-radius:10px;margin:8px 0;font-size:11px}.wf-report-item img{max-width:220px;max-height:160px;display:block;margin-top:8px;border-radius:8px}.wf-report-status{font-size:9px;font-weight:800;border-radius:20px;padding:4px 8px;background:#eaf7f2;color:#16836a}.wf-report-status.waiting{background:#eef2ff;color:#5668b5}.wf-report-status.check{background:#fff4e2;color:#a36a16}
+
+
+/* Personal Overview + guided weekly workflow */
+.wf-item-card{border:1px solid var(--line);border-radius:12px;padding:12px;margin:9px 0;background:var(--panel,#fff)}
+.wf-item-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:9px}
+.wf-item-toolbar strong{margin-right:auto;font-size:12px}
+.wf-rich-editor{min-height:76px;border:1px solid var(--line);border-radius:9px;padding:10px;font-size:12px;line-height:1.55;background:var(--surface,#fff);outline:none}
+.wf-rich-editor:empty:before{content:attr(data-placeholder);color:var(--muted,#8b8b98);pointer-events:none}
+.wf-rich-editor:focus{border-color:var(--accent,#6d70d6);box-shadow:0 0 0 3px rgba(109,112,214,.10)}
+.wf-rich-editor img{max-width:100%;max-height:260px;display:block;margin:8px 0;border-radius:8px}
+.wf-diagram-card{min-width:0}
+.wf-donut-wrap{width:120px;height:120px;position:relative;margin:10px auto 4px}
+.wf-donut-wrap svg{width:100%;height:100%}
+.wf-donut-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+.wf-donut-center strong{font-size:23px;line-height:1.1}
+.wf-donut-center small{font-size:9px;color:var(--muted,#888);margin-top:3px}
+.wf-progress-track{height:11px;border-radius:20px;background:var(--line,#e7e7ed);overflow:hidden;margin:18px 0 10px}
+.wf-progress-track i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#6b78e8,#25b58d)}
+.wf-edm-dots{display:flex;gap:9px;margin:18px 0 10px}
+.wf-edm-dots i{height:13px;flex:1;border-radius:10px;background:var(--line,#e7e7ed)}
+.wf-edm-dots i.done{background:#22a981}
+.wf-report-kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:16px}
+.wf-report-kpis>div{background:var(--surface,#f7f7fa);border:1px solid var(--line);border-radius:10px;padding:10px}
+.wf-report-kpis small{display:block;color:var(--muted);font-size:10px;margin-bottom:5px}
+.wf-report-kpis b{font-size:15px}
+.wf-report-description{font-size:12px;line-height:1.55;overflow-wrap:anywhere}
+.wf-report-description img{max-width:100%;max-height:260px;display:block;border-radius:8px;margin:8px 0}
+#drawerBody h3{font-size:13px;margin:18px 0 7px}
+.personal-reminder{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line)}
+.personal-reminder:last-child{border-bottom:0}
+.personal-reminder .pr-dot{width:8px;height:8px;border-radius:50%;background:#d99a36;margin-top:5px;flex:none}
+.personal-reminder .pr-dot.done{background:#22a981}
+.personal-reminder strong{font-size:12px;display:block}
+.personal-reminder small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
+.personal-commission-bars{display:flex;align-items:flex-end;gap:12px;height:190px;padding:12px 8px 0;border-bottom:1px solid var(--line)}
+.personal-commission-col{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:7px}
+.personal-commission-col .bar{width:min(42px,70%);min-height:3px;background:linear-gradient(180deg,#6e7ce7,#31b797);border-radius:7px 7px 2px 2px}
+.personal-commission-col b{font-size:10px;text-align:center;white-space:nowrap}
+.personal-commission-col small{font-size:10px;color:var(--muted)}
+@media(max-width:700px){.wf-report-kpis{grid-template-columns:1fr 1fr}.workflow-form-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -141,6 +184,7 @@ input,select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;b
  <div class="brand"><div class="brandmark">R</div><div><div class="brandname">Retention Intelligence</div><div class="brandtag">Performance workspace</div></div></div>
  <div><div class="navlabel">WORKSPACE</div><nav class="nav" id="mainNav">
   <button class="active" data-page="command"><span class="ico">✦</span>Command Center</button>
+  <button data-page="personal-overview"><span class="ico">◈</span>Overview</button>
   <button data-page="overview"><span class="ico">◈</span>Executive Overview</button>
   <button data-page="sales"><span class="ico">▥</span>Sales Performance</button>
   <button data-page="sales-workflow"><span class="ico">▤</span>Weekly Workflow</button>
@@ -204,6 +248,17 @@ input,select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;b
  </div>
 </section>
 
+<section class="page" id="page-personal-overview">
+ <div class="pagehead"><div><h2>My Overview</h2><p>Your monthly commission, progress and outstanding actions in one place.</p></div><span class="tag green" id="personalOverviewMonth">PERSONAL WORKSPACE</span></div>
+ <div class="kpis" id="personalOverviewKpis"></div>
+ <div class="grid2">
+  <div class="panel"><div class="panelhead"><div><div class="paneltitle">Monthly Commission</div><div class="panelsub">Your earned commission by month · activation + trading lot commission</div></div><span class="tag green">IDR</span></div><div id="personalCommissionChart"></div></div>
+  <div class="panel"><div class="panelhead"><div><div class="paneltitle">Tasks & Reminders</div><div class="panelsub">Items that still need your attention</div></div><span class="tag amber" id="personalPendingCount">0 PENDING</span></div><div id="personalTaskReminders"></div></div>
+ </div>
+ <div class="panel" style="margin-top:14px"><div class="panelhead"><div><div class="paneltitle">Commission History</div><div class="panelsub">Monthly commission summary for your account only.</div></div></div><div class="tablewrap" id="personalCommissionTable"></div></div>
+ <div class="panel" style="margin-top:14px"><div class="panelhead"><div><div class="paneltitle">My Progress Snapshot</div><div class="panelsub">Latest submitted weekly workflow progress.</div></div><button class="secondary" type="button" onclick="navigate('sales');setSalesSubtab('workflow')">Open Weekly Workflow</button></div><div id="personalWorkflowSnapshot"></div></div>
+</section>
+
 <section class="page" id="page-overview">
  <div class="hero"><div><h2>Sales workflow, made measurable.</h2><p>Monitor sales activity, responsiveness, performance quality and weekly execution.<br>System labels are translated from the original Mandarin report.</p></div><div class="hero-right"><div class="bigdate" id="heroDate">25 October 2026</div><div class="caption">LATEST SYSTEM SNAPSHOT</div></div></div>
  <div class="kpis" id="overviewKpis"></div>
@@ -242,7 +297,7 @@ input,select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;b
  <div class="panel" style="margin-top:14px"><div class="panelhead"><div><div class="paneltitle">Commission by sales owner</div><div class="panelsub">USD and IDR are displayed side by side using the editable exchange rate above.</div></div><span class="tag green">CLICK ROW FOR DETAIL</span></div><div class="tablewrap" id="salesDetailTable"></div></div>
  </div>
  <div id="salesWorkflowTab" class="hidden">
-  <div class="note"><strong>Weekly workflow:</strong> Submit one progress update per week. Cumulative fields show the total achieved up to that week; New Referral records only additions during the selected week. Previous weeks remain available in the monthly history.</div>
+  <div class="note"><strong>Weekly workflow:</strong> Enter the latest cumulative totals for the month. When you open a new week, the previous week's totals are carried forward so you only need to update what has changed. Earlier reports remain available in the monthly history.</div>
   <div class="filters" style="align-items:end">
    <label>Reporting month<input type="month" id="wfMonth" value="2026-11"></label>
    <label>Sales owner<select id="wfSales"><option value="">Select sales owner</option></select></label>
@@ -253,35 +308,34 @@ input,select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;b
   <div class="panel" id="wfSubmissionPanel" style="margin-bottom:14px">
    <div class="panelhead"><div><div class="paneltitle">My weekly update</div><div class="panelsub">A short weekly check-in. Enter your latest progress, then tell your Leader what is blocking you and what could improve.</div></div><span class="tag blue">WEEKLY CHECK-IN</span></div>
    <div class="wf-section">
-    <div class="wf-section-head"><span class="wf-step">01</span><div><strong>Progress numbers</strong><small>Use cumulative totals where indicated. New Referral is only the number added this week.</small></div></div>
+    <div class="wf-section-head"><span class="wf-step">01</span><div><strong>Monthly progress trackers</strong><small>Enter the latest cumulative totals for this month. Your diagrams update as you type.</small></div></div>
     <div class="workflow-form-grid">
-     <label><span>Not Confirmed <em>Remaining customers</em></span><input type="number" min="0" id="wfNotConfirmed" placeholder="e.g. 350"></label>
-     <label><span>New Referral <em>Added this week</em></span><input type="number" min="0" id="wfNewReferral" placeholder="e.g. 20"></label>
-     <label><span>Referral Existing <em>Cumulative total</em></span><input type="number" min="0" id="wfReferralExisting" placeholder="e.g. 120"></label>
-     <label><span>Referral Contacted <em>Cumulative total</em></span><input type="number" min="0" id="wfReferralContacted" placeholder="e.g. 70"></label>
-     <label><span>New Assignment <em>Monthly quota</em></span><input type="number" min="0" id="wfAssignmentTotal" placeholder="e.g. 2,000"></label>
-     <label><span>Called So Far <em>Cumulative total</em></span><input type="number" min="0" id="wfCalled" placeholder="e.g. 500"></label>
+     <label><span>Starting Not Confirmed <em>Initial count at the beginning of the month</em></span><input type="number" min="0" id="wfNotConfirmedStart" placeholder="e.g. 500"></label>
+     <label><span>Not Confirmed Remaining <em>Enter the remaining count. 0 means complete</em></span><input type="number" min="0" id="wfNotConfirmed" placeholder="e.g. 350"></label>
+     <label><span>Total Referrals <em>Cumulative monthly total</em></span><input type="number" min="0" id="wfReferralExisting" placeholder="e.g. 10"></label>
+     <label><span>Engaged Referrals <em>From total referrals</em></span><input type="number" min="0" id="wfReferralContacted" placeholder="e.g. 5"></label>
+     <label><span>Active Deposit <em>From engaged referrals</em></span><input type="number" min="0" id="wfReferralActive" placeholder="e.g. 1"></label>
+     <label><span>Monthly Call Target <em>Set at the start of the month</em></span><input type="number" min="0" id="wfAssignmentTotal" placeholder="e.g. 2,000"></label>
+     <label><span>Calls Completed <em>Cumulative progress to date</em></span><input type="number" min="0" id="wfCalled" placeholder="e.g. 500"></label>
     </div>
+    <div class="workflow-grid" id="wfDiagramPreview"></div>
+    <input type="hidden" id="wfNewReferral"><input type="hidden" id="wfSubmittedBy">
    </div>
    <div class="wf-section">
-    <div class="wf-section-head"><span class="wf-step">02</span><div><strong>EDM progress</strong><small>Tell your Leader whether the EDM task has been completed.</small></div></div>
+    <div class="wf-section-head"><span class="wf-step">02</span><div><strong>EDM task</strong><small>Complete one EDM task each week. The monthly tracker fills up to 4 tasks.</small></div></div>
     <div class="workflow-form-grid wf-edm-grid">
-     <label><span>EDM status</span><select id="wfEdm"><option value="pending">Not yet done</option><option value="done">Done</option><option value="not-applicable">Not applicable</option></select></label>
+     <label><span>EDM status for this week</span><select id="wfEdm"><option value="pending">Not yet done</option><option value="done">Done</option><option value="not-applicable">Not applicable</option></select></label>
      <label><span>Completion date <em>Only if completed</em></span><input type="date" id="wfEdmDate"></label>
-     <input type="hidden" id="wfSubmittedBy">
     </div>
+    <div id="wfEdmProgress" class="workflow-grid"></div>
    </div>
    <div class="wf-section">
-    <div class="wf-section-head"><span class="wf-step">03</span><div><strong>Problem this week</strong><small>What made your work difficult? Add context so your Leader can help.</small></div></div>
-    <label class="wf-wide-label" for="wfProblem">Describe the problem</label>
-    <textarea class="wf-large-textarea" id="wfProblem" placeholder="Example: Many customers have not responded after several contact attempts. Explain what happened and what support you need."></textarea>
-    <label class="wf-upload-label">Attach screenshot or evidence <em>Optional · image only</em><input type="file" id="wfProblemImage" accept="image/*"><div id="wfProblemPreview"></div></label>
+    <div class="wf-section-head"><span class="wf-step">03</span><div><strong>Problem this week</strong><small>Add each issue separately. Paste images directly into its description. Set a status for every point.</small></div></div>
+    <div id="wfProblemItems" class="wf-item-list"></div><button type="button" class="secondary" id="wfAddProblem">＋ Add problem</button>
    </div>
    <div class="wf-section">
-    <div class="wf-section-head"><span class="wf-step">04</span><div><strong>Suggestion this week</strong><small>What would make the workflow, tools or results better?</small></div></div>
-    <label class="wf-wide-label" for="wfSuggestion">Your suggestion</label>
-    <textarea class="wf-large-textarea" id="wfSuggestion" placeholder="Example: A clearer campaign script or a different follow-up approach could improve response rates."></textarea>
-    <label class="wf-upload-label">Attach supporting image <em>Optional</em><input type="file" id="wfSuggestionImage" accept="image/*"><div id="wfSuggestionPreview"></div></label>
+    <div class="wf-section-head"><span class="wf-step">04</span><div><strong>Suggestion this week</strong><small>Add each suggestion separately. Paste supporting images directly into its description. Set a status for every point.</small></div></div>
+    <div id="wfSuggestionItems" class="wf-item-list"></div><button type="button" class="secondary" id="wfAddSuggestion">＋ Add suggestion</button>
    </div>
    <div class="wf-section">
     <div class="wf-section-head"><span class="wf-step">05</span><div><strong>Additional notes</strong><small>Anything else your Leader should know?</small></div></div>
@@ -297,7 +351,7 @@ input,select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;b
    <div class="panelhead"><div><div class="paneltitle">Team submission overview</div><div class="panelsub">Supervisor view of weekly submissions for the selected month.</div></div><span class="tag">SUPERVISOR REVIEW</span></div>
    <div class="tablewrap" id="wfTeamTable"></div>
   </div>
-  <div class="note" style="margin-top:14px">Workflow entries are stored locally in this browser (same device and browser profile). In this version, sales can enter their updates in the same dashboard, but entries are not yet shared live across different computers. For a real team workflow with individual logins and central supervisor access, the next step is connecting a shared database and user permissions.</div>
+  <div class="note" style="margin-top:14px">Weekly reports are saved to the shared dashboard. Sales can submit and review their own reports; the Leader can review all Sales submissions and open each report in a detail popup.</div>
  </div>
 </section>
 
@@ -339,7 +393,7 @@ input,select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;b
  <div id="trend-monthly" class="hidden"><div class="note">Each month uses the latest uploaded snapshot for that month to prevent duplicate counting.</div><div class="kpis" id="monthlyKpis"></div><div class="panel"><div class="panelhead"><div class="paneltitle">Monthly performance history</div></div><div class="tablewrap" id="monthlyTable"></div></div></div>
  <div id="trend-quarterly" class="hidden"><div class="note">Quarterly performance uses the latest available response-time snapshot in each quarter. Snapshot values are not added together.</div><div class="kpis" id="quarterlyKpis"></div><div class="panel"><div class="panelhead"><div class="paneltitle">Quarterly performance history</div></div><div class="tablewrap" id="quarterlyTable"></div></div></div>
  <div id="trend-annual" class="hidden"><div class="note warning">Annual view uses the latest available snapshot in each year. Historical snapshots remain available below.</div><div class="kpis" id="annualKpis"></div><div class="panel"><div class="panelhead"><div class="paneltitle">Annual performance by year</div></div><div class="tablewrap" id="annualTable"></div></div></div>
- <div class="panel" style="margin-top:14px"><div class="panelhead"><div><div class="paneltitle">Response Time Performance</div><div class="panelsub">Average response time and replied-message volume by sales owner.</div></div><span class="tag blue" id="responseLatestTag">No response data yet</span></div><div class="kpis" id="responseKpis"></div><div class="tablewrap" id="responseLatestTable"><div class="empty">Paste response-time data in Upload Center to begin.</div></div><div class="small" id="responseUpdatedAt" style="margin-top:8px"></div><div class="filters" id="responseTrendTabs" style="margin-top:14px"><button class="secondary" data-response-period="daily">Daily</button><button class="soft" data-response-period="monthly">Monthly</button><button class="soft" data-response-period="quarterly">Quarterly</button><button class="soft" data-response-period="annual">Annual</button></div><div class="tablewrap" id="responsePeriodHistory"><div class="empty">No response-time snapshots saved.</div></div></div>
+ <div class="panel" style="margin-top:14px"><div class="panelhead"><div><div class="paneltitle">Response Time Performance</div><div class="panelsub">Average response time and replied-message volume by sales owner. Response-rate percentage requires total incoming-message counts, which are not included in this source.</div></div><span class="tag blue" id="responseLatestTag">No response data yet</span></div><div class="kpis" id="responseKpis"></div><div class="tablewrap" id="responseLatestTable"><div class="empty">Paste response-time data in Upload Center to begin.</div></div><div class="small" id="responseUpdatedAt" style="margin-top:8px"></div><div class="filters" id="responseTrendTabs" style="margin-top:14px"><button class="secondary" data-response-period="daily">Daily</button><button class="soft" data-response-period="monthly">Monthly</button><button class="soft" data-response-period="quarterly">Quarterly</button><button class="soft" data-response-period="annual">Annual</button></div><div class="tablewrap" id="responsePeriodHistory"><div class="empty">No response-time snapshots saved.</div></div></div>
  <div class="panel" style="margin-top:14px"><div class="panelhead"><div><div class="paneltitle">Response Time Update History</div><div class="panelsub">Each paste is saved as a dated snapshot; earlier updates are retained.</div></div></div><div class="tablewrap" id="responseHistoryTable"><div class="empty">No response-time snapshots saved.</div></div></div>
 </section>
 <section class="page" id="page-customers">
@@ -371,12 +425,12 @@ input,select{border:1px solid var(--line);border-radius:10px;padding:10px 12px;b
 <section class="page" id="page-upload">
  <div class="pagehead"><div><h2>Upload Center</h2><p>Two separate upload channels for the system report and private contact-proof file.</p></div><span class="tag blue">LOCAL PROCESSING</span></div>
  <div class="uploadgrid">
-  <div class="uploadcard"><div class="uploadicon">▤</div><h3>1. System Performance Report</h3><p>Upload the recurring Mandarin workbook like <b>销售绩效.xlsx</b>. The dashboard reads Sales Summary, Reward Details and the Export worksheet automatically.</p><div class="dropzone"><input type="file" id="systemFile" accept=".xlsx,.xls"></div><div class="uploadstatus" id="systemUploadStatus">No new file uploaded. The October sample summary is currently displayed.</div><div style="margin-top:10px"><button id="systemUploadBtn">Import System Report</button></div></div>
+  <div class="uploadcard"><div class="uploadicon">▤</div><h3>1. System Performance Report</h3><p>Upload the recurring Mandarin workbook like <b>销售绩效.xlsx</b>. The dashboard reads Sales Summary, Reward Details and Export. Sales owner mapping supports both the current “Sales” header and the older “Sales_最近一次” header.</p><div class="dropzone"><input type="file" id="systemFile" accept=".xlsx,.xls"></div><div class="uploadstatus" id="systemUploadStatus">No new file uploaded. The October sample summary is currently displayed.</div><div style="margin-top:10px"><button id="systemUploadBtn">Import System Report</button></div></div>
   <div class="uploadcard"><div class="uploadicon">▣</div><h3>2. Personal Contact & Proof File</h3><p>Upload the private individual workbook (for example, Dipa.xlsx). The dashboard reads SID, name, phone, contact flag, contact time, manual deposit date, trading date and photos embedded in the Contacted Proof column. Photos are matched by worksheet row and proof column.</p><div class="dropzone"><input type="file" id="personalFile" accept=".xlsx,.xls"></div><div class="uploadstatus" id="personalUploadStatus">No personal file uploaded.</div><div style="margin-top:10px"><button class="secondary" id="personalUploadBtn">Import Personal File</button></div></div>
  </div>
  <div class="panel" style="margin-top:14px"><div class="panelhead"><div><div class="paneltitle">3. Response Time Data · Paste Input</div><div class="panelsub">Copy rows from your source spreadsheet and paste them here. Leader only.</div></div><span class="tag blue">TWICE-WEEKLY SNAPSHOT</span></div>
   <div class="filters"><label class="small" for="responseAsOf">Data date</label><input type="date" id="responseAsOf"><label class="small" for="responsePeriod">Reporting period</label><select id="responsePeriod"><option value="daily">Daily</option><option value="weekly" selected>Weekly snapshot</option><option value="monthly">Monthly</option></select><label class="small" for="responseCategory">Data category</label><select id="responseCategory"><option value="outside">Outside Working Hours · 非工作时间</option><option value="inside">Inside Working Hours · 工作时间</option></select></div>
-  <p class="small" style="margin:8px 0">Select the category above, then paste its rows from the original 7-column report: <b>NO</b> (ignored) · <b>SALES</b> · <b>SID</b> · <b>PERIOD</b> · <b>WORKING-HOUR CATEGORY</b> · <b>NUMBER OF REPLIED MESSAGE</b> · <b>RESPONSE TIME / M</b>. Only rows matching the selected category will be imported. Upload the other category separately using the same data date; it will be merged, not replace the first category. Multiple SID rows are combined by sales using replied-message-weighted averages.</p>
+  <p class="small" style="margin:8px 0">Paste the original 7-column report directly: <b>NO</b> (ignored) · <b>SALES</b> · <b>SID</b> · <b>PERIOD</b> · <b>WORKING-HOUR CATEGORY</b> · <b>NUMBER OF REPLIED MESSAGE</b> · <b>RESPONSE TIME / M</b>. The dashboard automatically detects Inside / Outside Working Hours from each row, so both categories can be pasted together. Multiple SID rows are combined by sales using replied-message-weighted averages. For legacy 3-column data without a category column, the dropdown above is used.</p>
   <textarea id="responsePaste" rows="7" placeholder="NO&#9;SALES&#9;SID&#9;PERIOD&#9;工作时间 / 非工作时间&#9;NUMBER OF REPLIED MESSAGE&#9;RESPONSE TIME / M&#10;1&#9;Dani&#9;SID001&#9;Oct-26&#9;工作时间&#9;1280&#9;4.5&#10;2&#9;Dani&#9;SID001&#9;Oct-26&#9;非工作时间&#9;320&#9;18.2" style="width:100%;resize:vertical;border:1px solid var(--line);border-radius:11px;padding:12px;background:#faf9fd;color:var(--ink);font:12px/1.6 inherit"></textarea>
   <div class="workflow-actions" style="margin-top:10px"><button id="saveResponseDataBtn">Validate & Save Snapshot</button><span class="small" id="responsePasteStatus">No new response-time data pasted.</span></div>
   <div class="note" style="margin-top:10px">Every saved paste records its data date and import timestamp. Re-pasting the same date asks for confirmation before replacing that date's snapshot. Older dates remain in history. This browser prototype stores snapshots locally; team-wide sync requires the backend/database.</div>
@@ -414,6 +468,7 @@ const STATUS=[
 const TITLES={
  command:["Supervisor Command Center","Team health, sales ranking, opportunity gaps and commission outlook."],
  overview:["Executive Overview","A clear view of customer movement, active customers and earned commission."],
+ "personal-overview":["Overview","Your personal commission, progress and pending tasks."],
  sales:["Sales Performance","Review each sales owner's status breakdown and USD / IDR commission."],
  trends:["Performance Trends","Daily, monthly and annual results in one place."],
  customers:["Customer Directory","Explore customer activity records by SID and sales owner."],
@@ -946,34 +1001,89 @@ function wfFillSales(){
  sel.innerHTML='<option value="">Select sales owner</option>'+names.map(n=>`<option value="${wfEsc(n)}">${wfEsc(n)}</option>`).join("");
  if(names.includes(old))sel.value=old;
 }
-let wfProblemImageData="",wfSuggestionImageData="";
-function wfPreview(kind,data,name){
- const target=$(kind==="problem"?"wfProblemPreview":"wfSuggestionPreview");
- target.innerHTML=data?`<div class="workflow-image-preview"><img src="${data}" alt="Attached ${kind}"><span>${wfEsc(name||"Attached image")}</span><button type="button" class="secondary" data-remove-wf-image="${kind}">Remove</button></div>`:"";
+
+let wfProblemItems=[],wfSuggestionItems=[];
+const WF_STATUSES=[["need-check","Need to Check More"],["waiting","Waiting Response"],["solved","Solved"]];
+function wfStatusLabel(v){return (WF_STATUSES.find(x=>x[0]===v)||WF_STATUSES[0])[1]}
+function wfLegacyItems(value){if(!value)return [];try{let x=JSON.parse(value);if(Array.isArray(x))return x}catch(e){}return [{id:"legacy-"+Math.random().toString(36).slice(2),description:wfEsc(value),status:"need-check"}]}
+function wfRenderItems(kind,items){
+ const target=$(kind==="problem"?"wfProblemItems":"wfSuggestionItems");if(!target)return;
+ target.innerHTML=items.map((it,i)=>`<div class="wf-item-card" data-wf-card="${kind}" data-wf-index="${i}">
+  <div class="wf-item-toolbar"><strong>${kind==="problem"?"Problem":"Suggestion"} ${i+1}</strong><select data-wf-status="${kind}">${WF_STATUSES.map(([v,l])=>`<option value="${v}" ${it.status===v?"selected":""}>${l}</option>`).join("")}</select><button type="button" class="secondary" data-wf-remove="${kind}">Remove</button></div>
+  <div class="wf-rich-editor" contenteditable="true" data-wf-editor="${kind}" data-placeholder="Describe the ${kind} here. Paste screenshots or images directly into this area...">${it.description||""}</div>
+ </div>`).join("")||`<div class="empty">No ${kind}s added yet. Select “Add ${kind}” when you have one.</div>`;
 }
-function wfHandleImage(kind,file){
- if(!file){if(kind==="problem")wfProblemImageData="";else wfSuggestionImageData="";wfPreview(kind,"","");return}
- if(!file.type.startsWith("image/")){alert("Please select an image file.");return}
- if(file.size>1200000){alert("Please use an image smaller than 1.2 MB so it can be saved reliably in this browser.");return}
- const reader=new FileReader();
- reader.onload=()=>{if(kind==="problem")wfProblemImageData=reader.result;else wfSuggestionImageData=reader.result;wfPreview(kind,reader.result,file.name)};
- reader.readAsDataURL(file);
+function wfAddItem(kind){
+ const arr=kind==="problem"?wfProblemItems:wfSuggestionItems;
+ arr.push({id:"wf-"+Date.now()+"-"+Math.random().toString(36).slice(2,7),description:"",status:"need-check"});
+ wfRenderItems(kind,arr);
+}
+function wfCaptureItems(kind){
+ const arr=[...(kind==="problem"?wfProblemItems:wfSuggestionItems)];
+ document.querySelectorAll(`[data-wf-editor="${kind}"]`).forEach((el,i)=>{if(arr[i])arr[i].description=el.innerHTML});
+ document.querySelectorAll(`[data-wf-card="${kind}"] [data-wf-status]`).forEach((el,i)=>{if(arr[i])arr[i].status=el.value});
+ return arr;
+}
+function wfSetItems(kind,items){
+ if(kind==="problem")wfProblemItems=items||[];else wfSuggestionItems=items||[];
+ wfRenderItems(kind,kind==="problem"?wfProblemItems:wfSuggestionItems);
+}
+function wfPasteHandler(e){
+ const editor=e.target.closest("[data-wf-editor]");if(!editor||!e.clipboardData)return;
+ const files=[...(e.clipboardData.items||[])].filter(x=>x.kind==="file"&&x.type.startsWith("image/"));
+ if(!files.length)return;
+ e.preventDefault();
+ files.forEach(item=>{const file=item.getAsFile();if(!file)return;const reader=new FileReader();reader.onload=()=>{const img=document.createElement("img");img.src=reader.result;img.alt=file.name||"Pasted image";img.style.maxWidth="100%";img.style.maxHeight="260px";const sel=window.getSelection();if(sel&&sel.rangeCount){const range=sel.getRangeAt(0);range.deleteContents();range.insertNode(img);range.setStartAfter(img);range.collapse(true);sel.removeAllRanges();sel.addRange(range)}else editor.appendChild(img)};reader.readAsDataURL(file)});
+}
+function wfSanitizeHtml(raw){
+ const box=document.createElement("div");box.innerHTML=raw||"";
+ box.querySelectorAll("script,style,iframe,object,embed,link,meta").forEach(x=>x.remove());
+ box.querySelectorAll("*").forEach(el=>{
+  [...el.attributes].forEach(a=>{if(!["src","alt","title","href"].includes(a.name.toLowerCase()))el.removeAttribute(a.name)});
+  if(el.tagName==="IMG"){el.removeAttribute("onerror");el.style.maxWidth="100%";el.style.maxHeight="260px"}
+  else if(el.tagName==="A"){const href=el.getAttribute("href")||"";if(!/^https?:\/\//i.test(href))el.removeAttribute("href")}
+ });
+ return box.innerHTML;
 }
 function wfReadForm(){return {
- notConfirmed:num($("wfNotConfirmed").value),newReferral:num($("wfNewReferral").value),
- referralExisting:num($("wfReferralExisting").value),referralContacted:num($("wfReferralContacted").value),
+ notConfirmedStart:num($("wfNotConfirmedStart").value),notConfirmed:num($("wfNotConfirmed").value),newReferral:0,
+ referralExisting:num($("wfReferralExisting").value),referralContacted:num($("wfReferralContacted").value),referralActive:num($("wfReferralActive").value),
  assignmentTotal:num($("wfAssignmentTotal").value),called:num($("wfCalled").value),
  edm:$("wfEdm").value,edmDate:$("wfEdmDate").value,submittedBy:$("wfSubmittedBy").value.trim(),notes:$("wfNotes").value.trim(),
- problem:$("wfProblem").value.trim(),problemImage:wfProblemImageData,suggestion:$("wfSuggestion").value.trim(),suggestionImage:wfSuggestionImageData,
+ problems:wfCaptureItems("problem").map(x=>({...x,description:wfSanitizeHtml(x.description)})),
+ suggestions:wfCaptureItems("suggestion").map(x=>({...x,description:wfSanitizeHtml(x.description)})),
  updatedAt:new Date().toISOString()
 }}
 function wfSetForm(d){
- ["NotConfirmed","NewReferral","ReferralExisting","ReferralContacted","AssignmentTotal","Called"].forEach((k,i)=>$(["wfNotConfirmed","wfNewReferral","wfReferralExisting","wfReferralContacted","wfAssignmentTotal","wfCalled"][i]).value=d?d[["notConfirmed","newReferral","referralExisting","referralContacted","assignmentTotal","called"][i]]??"": "");
+ const vals=["notConfirmedStart","notConfirmed","referralExisting","referralContacted","referralActive","assignmentTotal","called"];
+ const ids=["wfNotConfirmedStart","wfNotConfirmed","wfReferralExisting","wfReferralContacted","wfReferralActive","wfAssignmentTotal","wfCalled"];
+ vals.forEach((k,i)=>$(ids[i]).value=d?.[k]??"");
  $("wfEdm").value=d?.edm||"pending";$("wfEdmDate").value=d?.edmDate||"";$("wfSubmittedBy").value=d?.submittedBy||"";$("wfNotes").value=d?.notes||"";
- $("wfProblem").value=d?.problem||"";$("wfSuggestion").value=d?.suggestion||"";
- wfProblemImageData=d?.problemImage||"";wfSuggestionImageData=d?.suggestionImage||"";
- wfPreview("problem",wfProblemImageData,"Saved problem attachment");wfPreview("suggestion",wfSuggestionImageData,"Saved suggestion attachment");
- $("wfProblemImage").value="";$("wfSuggestionImage").value="";
+ wfSetItems("problem",d?.problems|| (d?.problem?[{id:"legacy-problem",description:wfEsc(d.problem),status:"need-check"}]:[]));
+ wfSetItems("suggestion",d?.suggestions|| (d?.suggestion?[{id:"legacy-suggestion",description:wfEsc(d.suggestion),status:"need-check"}]:[]));
+ wfRenderDiagrams();
+}
+function wfRenderDonut(value,total,center,label,sub){
+ const pct=total>0?Math.max(0,Math.min(100,value/total*100)):0;
+ return `<div class="workflow-card wf-diagram-card"><div class="wf-label">${label}</div><div class="wf-donut-wrap"><svg viewBox="0 0 120 120" role="img" aria-label="${Math.round(pct)} percent"><circle cx="60" cy="60" r="47" fill="none" stroke="var(--line,#e5e7eb)" stroke-width="12"/><circle cx="60" cy="60" r="47" fill="none" stroke="var(--accent,#16a34a)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${2*Math.PI*47*pct/100} ${2*Math.PI*47}" transform="rotate(-90 60 60)"/></svg><div class="wf-donut-center"><strong>${center}</strong><small>${sub}</small></div></div><div class="wf-value">${fmt(value)} / ${fmt(total)}</div><div class="wf-sub">${fmt(pct,1)}% completed</div></div>`;
+}
+function wfRenderBar(value,total,label,sub,remaining=false){
+ const pct=total>0?Math.max(0,Math.min(100,(remaining?(total-value):value)/total*100)):(remaining&&value===0?100:0);
+ return `<div class="workflow-card wf-diagram-card"><div class="wf-label">${label}</div><div class="wf-value">${fmt(value)}${remaining?" remaining":""}</div><div class="wf-progress-track"><i style="width:${pct}%"></i></div><div class="wf-sub">${fmt(pct,1)}% ${sub}</div></div>`;
+}
+function wfRenderDiagrams(){
+ const d=wfReadFormSafe();if(!$("wfDiagramPreview"))return;
+ const referral=wfRenderDonut(d.referralContacted,d.referralExisting,d.referralActive,"Referral Engagement","Active Deposit");
+ const notConf=wfRenderBar(d.notConfirmed,d.notConfirmedStart,"Not Confirmed","completed",true);
+ const calls=wfRenderBar(d.called,d.assignmentTotal,"Call Progression","of monthly target");
+ $("wfDiagramPreview").innerHTML=referral+notConf+calls;
+ const m=$("wfMonth").value,s=$("wfSales").value,w=Number($("wfWeek").value||1);
+ const completed=[1,2,3,4].filter(n=>{const x=n===w?{edm:$("wfEdm").value}:wfGet(m,s,String(n));return x?.edm==="done"}).length;
+ $("wfEdmProgress").innerHTML=`<div class="workflow-card wf-diagram-card"><div class="wf-label">Monthly EDM Tasks</div><div class="wf-value">${completed}/4</div><div class="wf-edm-dots">${[1,2,3,4].map(n=>`<i class="${n<=completed?"done":""}"></i>`).join("")}</div><div class="wf-sub">${completed} of 4 weekly tasks completed</div></div>`;
+}
+function wfReadFormSafe(){
+ const get=id=>$(id)?num($(id).value):0;
+ return {notConfirmedStart:get("wfNotConfirmedStart"),notConfirmed:get("wfNotConfirmed"),referralExisting:get("wfReferralExisting"),referralContacted:get("wfReferralContacted"),referralActive:get("wfReferralActive"),assignmentTotal:get("wfAssignmentTotal"),called:get("wfCalled")};
 }
 async function wfCurrentUserId(){const {data:{user},error}=await supabaseClient.auth.getUser();if(error||!user)throw new Error("Your login session has expired. Please sign in again.");return user.id}
 async function wfOwnerUserId(owner){
@@ -982,32 +1092,59 @@ async function wfOwnerUserId(owner){
  const match=(data||[]).find(p=>sameSales(p.sales_name,owner));if(!match)throw new Error("No active Supabase account is linked to "+owner+".");return match.id;
 }
 function wfMonthDate(month){return /^\d{4}-\d{2}$/.test(month)?month+"-01":month}
-async function wfUploadImage(dataUrl,ownerId,month,week,kind){
+async function wfUploadImage(dataUrl,ownerId,month,week,kind,index=0){
  if(!dataUrl)return null;if(dataUrl.startsWith("http")){let marker="/storage/v1/object/sign/retention-proofs/";let i=dataUrl.indexOf(marker);return i>=0?decodeURIComponent(dataUrl.slice(i+marker.length).split("?")[0]):dataUrl}if(!dataUrl.startsWith("data:"))return dataUrl;
  const m=dataUrl.match(/^data:([^;,]+);base64,(.+)$/);if(!m)throw new Error("Workflow image could not be read.");
  const bytes=Uint8Array.from(atob(m[2]),c=>c.charCodeAt(0)),blob=new Blob([bytes],{type:m[1]});
  const ext=(m[1].split("/")[1]||"jpg").replace(/[^a-z0-9]/gi,"");
- const path=`${ownerId}/weekly-workflow/${month}/week-${week}-${kind}.${ext}`;
+ const path=`${ownerId}/weekly-workflow/${month}/week-${week}-${kind}-${index}.${ext}`;
  const {error}=await supabaseClient.storage.from("retention-proofs").upload(path,blob,{upsert:true,contentType:m[1]});if(error)throw error;return path;
 }
 async function wfSignedImage(path){if(!path)return "";if(path.startsWith("data:"))return path;const {data,error}=await supabaseClient.storage.from("retention-proofs").createSignedUrl(path,3600);if(error)throw error;return data.signedUrl}
-function wfDbToEntry(row){return {notConfirmed:row.not_confirmed,newReferral:row.new_referral,referralExisting:row.referral_existing,referralContacted:row.referral_contacted,assignmentTotal:row.assignment_total,called:row.called_so_far,edm:row.edm_status||"pending",edmDate:row.edm_date||"",problem:row.problem||"",problemImage:row.problem_image_path||"",suggestion:row.suggestion||"",suggestionImage:row.suggestion_image_path||"",notes:row.notes||"",updatedAt:row.updated_at||row.created_at,submittedBy:row.submitted_by||""}}
+async function wfUploadRichItems(items,ownerId,month,week,kind){
+ const paths=[];const out=[];
+ for(let i=0;i<items.length;i++){let description=items[i].description||"";const matches=[...description.matchAll(/<img\b[^>]*\bsrc=["']([^"']+)["'][^>]*>/gi)];
+  for(const match of matches){const src=match[1];let path=null;
+   if(src.startsWith("data:image/"))path=await wfUploadImage(src,ownerId,month,week,kind,i*20+paths.length);
+   else if(src.includes("/storage/v1/object/sign/retention-proofs/"))path=await wfUploadImage(src,ownerId,month,week,kind,i*20+paths.length);
+   if(path){paths.push(path);description=description.replace(src,path)}
+  }
+  out.push({...items[i],description});
+ }
+ return {items:out,paths};
+}
+async function wfResolveRichItems(items,pathsValue){
+ let paths=[];try{paths=JSON.parse(pathsValue||"[]");if(!Array.isArray(paths))paths=[paths]}catch(e){if(pathsValue)paths=[pathsValue]}
+ let out=[];for(let i=0;i<(items||[]).length;i++){const item=items[i];let description=item.description||"";for(const path of paths){const url=await wfSignedImage(path);if(description.includes(path))description=description.split(path).join(url);else if(paths.length===1&&i===0)description+=`<p><img src="${url}" alt="Previously attached image"></p>`}out.push({...item,description})}return out;
+}
+function wfDbToEntry(row){
+ let notes=row.notes||"",meta={};if(notes.startsWith("__WF_META__")){try{meta=JSON.parse(notes.slice(11));notes=meta.notes||""}catch(e){}}
+ const parseItems=(v)=>{if(!v)return [];try{let x=JSON.parse(v);return Array.isArray(x)?x:[]}catch(e){return [{id:"legacy",description:wfEsc(v),status:"need-check"}]}};
+ return {notConfirmedStart:Number(meta.notConfirmedStart||0),notConfirmed:row.not_confirmed,newReferral:row.new_referral,referralExisting:row.referral_existing,referralContacted:row.referral_contacted,referralActive:Number(meta.referralActive||0),assignmentTotal:row.assignment_total,called:row.called_so_far,edm:row.edm_status||"pending",edmDate:row.edm_date||"",problems:parseItems(row.problem),problemImagePaths:row.problem_image_path||"",suggestions:parseItems(row.suggestion),suggestionImagePaths:row.suggestion_image_path||"",notes,updatedAt:row.updated_at||row.created_at,submittedBy:row.submitted_by||""}
+}
 async function wfLoadCloud(month,owner,week){
  if(!supabaseClient)return null;
  const userId=await wfOwnerUserId(owner);const {data,error}=await supabaseClient.from("weekly_workflow_submissions").select("*").eq("sales_user_id",userId).eq("report_month",wfMonthDate(month)).eq("week_number",Number(week)).maybeSingle();if(error)throw error;
- if(!data)return null;let entry=wfDbToEntry(data);entry.problemImage=await wfSignedImage(entry.problemImage);entry.suggestionImage=await wfSignedImage(entry.suggestionImage);return entry;
+ if(!data)return null;let entry=wfDbToEntry(data);entry.problems=await wfResolveRichItems(entry.problems,entry.problemImagePaths);entry.suggestions=await wfResolveRichItems(entry.suggestions,entry.suggestionImagePaths);return entry;
 }
 async function wfRefreshTeamCloud(month){
  if(!supabaseClient||activeAccess.role!=="leader")return;
  const {data,error}=await supabaseClient.from("weekly_workflow_submissions").select("*").eq("report_month",wfMonthDate(month));if(error)throw error;
  const ids=[...new Set((data||[]).map(r=>r.sales_user_id))];let profiles=[];if(ids.length){const {data:p,error:pe}=await supabaseClient.from("profiles").select("id,sales_name").in("id",ids);if(pe)throw pe;profiles=p||[]}
- for(const row of data||[]){let profile=profiles.find(p=>p.id===row.sales_user_id),owner=profile?salesShort(profile.sales_name):"Unassigned",d=wfDbToEntry(row);d.problemImage=await wfSignedImage(d.problemImage);d.suggestionImage=await wfSignedImage(d.suggestionImage);workflowEntries[wfKey(month,owner,String(row.week_number))]=d}
+ for(const row of data||[]){let profile=profiles.find(p=>p.id===row.sales_user_id),owner=profile?salesShort(profile.sales_name):"Unassigned",d=wfDbToEntry(row);d.problems=await wfResolveRichItems(d.problems,d.problemImagePaths);d.suggestions=await wfResolveRichItems(d.suggestions,d.suggestionImagePaths);workflowEntries[wfKey(month,owner,String(row.week_number))]=d}
+}
+async function wfRefreshMyMonthCloud(month,owner){
+ if(!supabaseClient||activeAccess.role!=="sales")return;
+ const uid=await wfCurrentUserId();
+ const {data,error}=await supabaseClient.from("weekly_workflow_submissions").select("*").eq("sales_user_id",uid).eq("report_month",wfMonthDate(month));
+ if(error)throw error;
+ for(const row of data||[]){const d=wfDbToEntry(row);d.problems=await wfResolveRichItems(d.problems,d.problemImagePaths);d.suggestions=await wfResolveRichItems(d.suggestions,d.suggestionImagePaths);workflowEntries[wfKey(month,owner,String(row.week_number))]=d}
 }
 async function wfLoad(){
  if(activeAccess.role==="sales")$("wfSales").value=activeAccess.sales;
  let m=$("wfMonth").value,s=$("wfSales").value,w=$("wfWeek").value;
  if(!s){wfSetForm(null);$("wfSaveStatus").textContent="Please select a sales owner.";wfRender();return}
- try{let d=await wfLoadCloud(m,s,w);if(d)workflowEntries[wfKey(m,s,w)]=d;else delete workflowEntries[wfKey(m,s,w)];wfSetForm(d);$("wfSaveStatus").textContent=d?"Cloud submission loaded · "+new Date(d.updatedAt).toLocaleString():"No cloud submission for this week yet.";await wfRefreshTeamCloud(m);wfRender()}
+ try{if(activeAccess.role==="sales")await wfRefreshMyMonthCloud(m,s);let d=await wfLoadCloud(m,s,w);if(d)workflowEntries[wfKey(m,s,w)]=d;else delete workflowEntries[wfKey(m,s,w)];if(!d){let prev=Number(w)>1?wfGet(m,s,String(Number(w)-1)):null;d=prev?{notConfirmedStart:prev.notConfirmedStart||prev.notConfirmed,notConfirmed:prev.notConfirmed,referralExisting:prev.referralExisting,referralContacted:prev.referralContacted,referralActive:prev.referralActive||0,assignmentTotal:prev.assignmentTotal,called:prev.called,edm:"pending",problems:[],suggestions:[],notes:""}:null}wfSetForm(d);$("wfSaveStatus").textContent=workflowEntries[wfKey(m,s,w)]?"Cloud submission loaded · "+new Date(workflowEntries[wfKey(m,s,w)].updatedAt).toLocaleString():"No report yet. Previous week's cumulative values have been carried forward where available.";await wfRefreshTeamCloud(m);wfRender()}
  catch(e){let d=wfGet(m,s,w);wfSetForm(d);$("wfSaveStatus").textContent="Cloud load failed: "+e.message+(d?" · Showing this browser's saved copy.":"");wfRender()}
 }
 
@@ -1016,41 +1153,51 @@ async function wfSave(){
  let m=$("wfMonth").value,s=$("wfSales").value,w=$("wfWeek").value;
  if(!m||!s){$("wfSaveStatus").textContent="Please select a reporting month and sales owner.";return}
  let d=wfReadForm();
- if(d.referralContacted>d.referralExisting){$("wfSaveStatus").textContent="Referral Contacted cannot be higher than Referral Existing.";return}
- if(d.called>d.assignmentTotal&&d.assignmentTotal>0){$("wfSaveStatus").textContent="Called so far cannot exceed the monthly assignment quota.";return}
+ if(d.referralContacted>d.referralExisting){$("wfSaveStatus").textContent="Engaged referrals cannot exceed total referrals.";return}
+ if(d.referralActive>d.referralContacted){$("wfSaveStatus").textContent="Active deposit cannot exceed engaged referrals.";return}
+ if(d.called>d.assignmentTotal&&d.assignmentTotal>0){$("wfSaveStatus").textContent="Calls completed cannot exceed the monthly target.";return}
+ if(d.notConfirmedStart>0&&d.notConfirmed>d.notConfirmedStart){$("wfSaveStatus").textContent="Not Confirmed Remaining cannot exceed the starting count.";return}
+ $("wfSaveStatus").textContent="Saving weekly report…";
  try{
   const ownerId=await wfOwnerUserId(s),userId=await wfCurrentUserId();
-  const problemPath=await wfUploadImage(d.problemImage,ownerId,m,w,"problem"),suggestionPath=await wfUploadImage(d.suggestionImage,ownerId,m,w,"suggestion");
-  const payload={sales_user_id:ownerId,report_month:wfMonthDate(m),week_number:Number(w),not_confirmed:d.notConfirmed,new_referral:d.newReferral,referral_existing:d.referralExisting,referral_contacted:d.referralContacted,assignment_total:d.assignmentTotal,called_so_far:d.called,edm_status:d.edm,edm_date:d.edmDate||null,problem:d.problem||null,problem_image_path:problemPath,suggestion:d.suggestion||null,suggestion_image_path:suggestionPath,notes:d.notes||null,submitted_by:userId,status:"submitted",updated_at:new Date().toISOString()};
+  const probs=await wfUploadRichItems(d.problems,ownerId,m,w,"problem"),sugs=await wfUploadRichItems(d.suggestions,ownerId,m,w,"suggestion");
+  const meta="__WF_META__"+JSON.stringify({notes:d.notes,notConfirmedStart:d.notConfirmedStart,referralActive:d.referralActive});
+  const payload={sales_user_id:ownerId,report_month:wfMonthDate(m),week_number:Number(w),not_confirmed:d.notConfirmed,new_referral:0,referral_existing:d.referralExisting,referral_contacted:d.referralContacted,assignment_total:d.assignmentTotal,called_so_far:d.called,edm_status:d.edm,edm_date:d.edmDate||null,problem:JSON.stringify(probs.items),problem_image_path:JSON.stringify(probs.paths),suggestion:JSON.stringify(sugs.items),suggestion_image_path:JSON.stringify(sugs.paths),notes:meta,submitted_by:userId,status:"submitted",updated_at:new Date().toISOString()};
   const {error}=await supabaseClient.from("weekly_workflow_submissions").upsert(payload,{onConflict:"sales_user_id,report_month,week_number"});if(error)throw error;
-  d.problemImage=await wfSignedImage(problemPath);d.suggestionImage=await wfSignedImage(suggestionPath);workflowEntries[wfKey(m,s,w)]=d;wfSaveLocal();$("wfSaveStatus").textContent="Submitted to Supabase successfully · "+new Date().toLocaleString();await wfRefreshTeamCloud(m);wfRender();
- }catch(e){workflowEntries[wfKey(m,s,w)]=d;wfSaveLocal();$("wfSaveStatus").textContent="Cloud submission failed: "+e.message+". A local browser copy was kept; it has not been shared with Leader.";wfRender()}
+  d.problems=await wfResolveRichItems(probs.items,JSON.stringify(probs.paths));d.suggestions=await wfResolveRichItems(sugs.items,JSON.stringify(sugs.paths));d.problemImagePaths=JSON.stringify(probs.paths);d.suggestionImagePaths=JSON.stringify(sugs.paths);
+  workflowEntries[wfKey(m,s,w)]=d;wfSaveLocal();$("wfSaveStatus").textContent="Weekly report saved to the shared dashboard · "+new Date().toLocaleString();
+  await wfRefreshTeamCloud(m);wfRender();renderPersonalOverview();
+ }catch(e){$("wfSaveStatus").textContent="Could not save to the shared dashboard: "+e.message+". Your form remains open; please retry.";wfRender()}
 }
 function wfProgressHTML(m,s){
  let records=[1,2,3,4,5].map(w=>({week:w,d:wfGet(m,s,String(w))})).filter(x=>x.d);
  if(!records.length)return '<div class="empty">No weekly submissions saved for this sales owner and month.</div>';
- let rows=records.map(({week:w,d})=>{
- let pct=d.assignmentTotal?Math.min(100,d.called/d.assignmentTotal*100):0;
- return `<tr><td><b>Week ${w}</b></td><td class="num">${fmt(d.notConfirmed)}</td><td class="num">${fmt(d.newReferral)}</td><td class="num">${fmt(d.referralExisting)}</td><td class="num">${fmt(d.referralContacted)}</td><td class="num">${fmt(d.assignmentTotal)}</td><td class="num">${fmt(d.called)}</td><td><div class="workflow-progress"><i style="width:${pct}%"></i></div><span class="small">${fmt(pct,1)}%</span></td><td><span class="workflow-status ${d.edm==='done'?'':'pending'}">${d.edm==='done'?'Done':d.edm==='not-applicable'?'N/A':'Pending'}</span></td><td>${d.problem?wfEsc(d.problem):"—"} ${d.problemImage?`<a href="${d.problemImage}" target="_blank" rel="noopener">View image</a>`:""}</td><td>${d.suggestion?wfEsc(d.suggestion):"—"} ${d.suggestionImage?`<a href="${d.suggestionImage}" target="_blank" rel="noopener">View image</a>`:""}</td><td>${wfEsc(d.notes||"—")}</td></tr>`
- }).join("");
- return `<table class="data-table workflow-table"><thead><tr><th>Week</th><th>Not Confirmed Remaining</th><th>New Referral</th><th>Referral Existing</th><th>Referral Contacted</th><th>Assignment Quota</th><th>Called Cumulative</th><th>Call Completion</th><th>EDM</th><th>Problem / Evidence</th><th>Suggestion / Evidence</th><th>Notes</th></tr></thead><tbody>${rows}</tbody></table>`;
+ return `<table class="data-table workflow-table"><thead><tr><th>Week</th><th>Referral Engaged</th><th>Active Deposit</th><th>Not Confirmed</th><th>Calls</th><th>EDM</th><th>Problems</th><th>Suggestions</th><th>Report</th></tr></thead><tbody>${records.map(({week,d})=>`<tr><td><b>Week ${week}</b></td><td class="num">${fmt(d.referralContacted)} / ${fmt(d.referralExisting)}</td><td class="num">${fmt(d.referralActive||0)}</td><td class="num">${fmt(d.notConfirmed)}</td><td class="num">${fmt(d.called)} / ${fmt(d.assignmentTotal)}</td><td><span class="workflow-status ${d.edm==='done'?'':'pending'}">${d.edm==='done'?'Done':d.edm==='not-applicable'?'N/A':'Pending'}</span></td><td>${(d.problems||[]).length}</td><td>${(d.suggestions||[]).length}</td><td><button type="button" class="secondary" data-wf-report="${week}" data-wf-owner="${wfEsc(s)}">View Report</button></td></tr>`).join("")}</tbody></table>`;
+}
+function wfOpenReport(owner,week){
+ const d=wfGet($("wfMonth").value,owner,String(week));if(!d)return;
+ const renderItems=(items)=>items?.length?items.map((it,i)=>`<div class="wf-report-item"><div class="wf-item-toolbar"><b>${i+1}. ${wfStatusLabel(it.status)}</b><span class="workflow-status ${it.status==='solved'?'':'pending'}">${wfStatusLabel(it.status)}</span></div><div class="wf-report-description">${it.description||"—"}</div></div>`).join(""):'<div class="empty">No items submitted.</div>';
+ $("drawerTitle").textContent=`${owner} · Week ${week} Report`;
+ $("drawerBody").innerHTML=`<div class="wf-report-kpis"><div><small>Referral engagement</small><b>${fmt(d.referralContacted)} / ${fmt(d.referralExisting)}</b></div><div><small>Active deposit</small><b>${fmt(d.referralActive||0)}</b></div><div><small>Not Confirmed remaining</small><b>${fmt(d.notConfirmed)}</b></div><div><small>Call progression</small><b>${fmt(d.called)} / ${fmt(d.assignmentTotal)}</b></div><div><small>EDM task</small><b>${d.edm==='done'?'Done':d.edm==='not-applicable'?'N/A':'Pending'}</b></div></div><h3>Problems This Week</h3>${renderItems(d.problems)}<h3>Suggestions This Week</h3>${renderItems(d.suggestions)}<h3>Additional Notes</h3><p>${wfEsc(d.notes||"—")}</p>`;
+ $("drawerBack").classList.add("open");
 }
 function wfRender(){
  if(!$("wfSummary"))return;
  if(activeAccess.role==="sales")$("wfSales").value=activeAccess.sales;
- let m=$("wfMonth").value,s=$("wfSales").value,w=$("wfWeek").value;
- let d=s?wfGet(m,s,w):null;
- let pct=d&&d.assignmentTotal?d.called/d.assignmentTotal*100:0;
+ let m=$("wfMonth").value,s=$("wfSales").value,w=$("wfWeek").value,d=s?wfGet(m,s,w):null;
+ const safe=d||wfReadFormSafe();
+ const pct=safe.assignmentTotal?safe.called/safe.assignmentTotal*100:0;
  $("wfSummary").innerHTML=[
-  ["Not Confirmed Remaining",d?fmt(d.notConfirmed):"—","Lower is better"],
-  ["Referral Contacted",d?fmt(d.referralContacted):"—",d?fmt(d.referralExisting)+" existing":"Cumulative total"],
-  ["New Assignment Called",d?fmt(d.called):"—",d?fmt(pct,1)+"% of quota":"Cumulative total"],
-  ["EDM Status",d?(d.edm==="done"?"Done":d.edm==="not-applicable"?"N/A":"Pending"):"—",d?.edmDate||"Selected week"]
+  ["Referral Engagement",d?`${fmt(d.referralContacted)} / ${fmt(d.referralExisting)}`:"—",d?`${fmt(d.referralActive||0)} active deposit`:"Cumulative total"],
+  ["Not Confirmed Remaining",d?fmt(d.notConfirmed):"—","0 means completed"],
+  ["Call Progression",d?`${fmt(d.called)} / ${fmt(d.assignmentTotal)}`:"—",d?fmt(pct,1)+"% of monthly target":"Cumulative total"],
+  ["EDM This Week",d?(d.edm==="done"?"Done":d.edm==="not-applicable"?"N/A":"Pending"):"—",d?.edmDate||"Selected week"]
  ].map(([a,b,c])=>`<div class="workflow-card"><div class="wf-label">${a}</div><div class="wf-value">${b}</div><div class="wf-sub">${c}</div></div>`).join("");
+ wfRenderDiagrams();
  $("wfProgressTable").innerHTML=s?wfProgressHTML(m,s):'<div class="empty">Select a sales owner to view weekly progress.</div>';
  let names=saleData().map(x=>x.sales);
  let team=names.map(n=>({name:n,week:[1,2,3,4,5].map(x=>({w:x,d:wfGet(m,n,String(x))})).filter(x=>x.d).sort((a,b)=>b.w-a.w)[0]}));
- $("wfTeamTable").innerHTML=team.some(x=>x.week)?`<table class="data-table"><thead><tr><th>Sales Owner</th><th>Latest Week</th><th>Not Confirmed Remaining</th><th>Referral Existing</th><th>Referral Contacted</th><th>Calls Completed</th><th>EDM</th><th>Last Updated</th></tr></thead><tbody>${team.filter(x=>x.week).map(x=>{let d=x.week.d;return `<tr><td><b>${wfEsc(x.name)}</b></td><td>Week ${x.week.w}</td><td class="num">${fmt(d.notConfirmed)}</td><td class="num">${fmt(d.referralExisting)}</td><td class="num">${fmt(d.referralContacted)}</td><td class="num">${fmt(d.called)} / ${fmt(d.assignmentTotal)}</td><td><span class="workflow-status ${d.edm==='done'?'':'pending'}">${d.edm==='done'?'Done':d.edm==='not-applicable'?'N/A':'Pending'}</span></td><td>${new Date(d.updatedAt).toLocaleDateString()}</td></tr>`}).join("")}</tbody></table>`:'<div class="empty">No sales submissions for this month yet.</div>';
+ $("wfTeamTable").innerHTML=team.some(x=>x.week)?`<table class="data-table"><thead><tr><th>Sales Owner</th><th>Latest Week</th><th>Referral Engaged</th><th>Active Deposit</th><th>Not Confirmed</th><th>Call Progress</th><th>EDM</th><th>Last Updated</th><th>Report</th></tr></thead><tbody>${team.filter(x=>x.week).map(x=>{let d=x.week.d;return `<tr><td><b>${wfEsc(x.name)}</b></td><td>Week ${x.week.w}</td><td class="num">${fmt(d.referralContacted)} / ${fmt(d.referralExisting)}</td><td class="num">${fmt(d.referralActive||0)}</td><td class="num">${fmt(d.notConfirmed)}</td><td class="num">${fmt(d.called)} / ${fmt(d.assignmentTotal)}</td><td><span class="workflow-status ${d.edm==='done'?'':'pending'}">${d.edm==='done'?'Done':d.edm==='not-applicable'?'N/A':'Pending'}</span></td><td>${d.updatedAt?new Date(d.updatedAt).toLocaleDateString():"—"}</td><td><button type="button" class="secondary" data-wf-report="${x.week.w}" data-wf-owner="${wfEsc(x.name)}">View Report</button></td></tr>`}).join("")}</tbody></table>`:'<div class="empty">No sales submissions for this month yet.</div>';
 }
 function setSalesSubtab(tab){
  if(activeAccess.role==="sales"){ $("salesStatusSelect").value=encodeURIComponent(activeAccess.sales); $("wfSales").value=activeAccess.sales; }
@@ -1064,7 +1211,7 @@ function bindSalesRows(id){document.querySelectorAll("#"+id+" tbody tr").forEach
 function closeDrawer(){$("drawerBack").classList.remove("open")}
 $("drawerBack").addEventListener("click",e=>{if(e.target===$("drawerBack"))closeDrawer()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer()});
-function navigate(p){if(activeAccess.role==="sales"&&!(["sales","trends"].includes(p)))p="sales";closeDrawer();document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));$("page-"+p).classList.add("active");document.querySelectorAll(".sidebar button[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===p));$("pageTitle").textContent=TITLES[p][0];$("pageSubtitle").textContent=TITLES[p][1];renderPage(p)}
+function navigate(p){if(activeAccess.role==="sales"&&!(["personal-overview","sales","trends"].includes(p)))p="personal-overview";closeDrawer();document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));$("page-"+p).classList.add("active");document.querySelectorAll(".sidebar button[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===p));$("pageTitle").textContent=TITLES[p][0];$("pageSubtitle").textContent=TITLES[p][1];renderPage(p)}
 document.querySelector(".sidebar").addEventListener("click",e=>{
  let b=e.target.closest("button[data-page]");
  if(!b)return;
@@ -1074,8 +1221,55 @@ document.querySelector(".sidebar").addEventListener("click",e=>{
 });
 
 function renderTrends(){renderDaily();renderMonthly();renderAnnual();renderResponseTimes()}
-function renderPage(p){({command:renderCommandCenter,overview:renderOverview,sales:renderSales,trends:renderTrends,customers:renderCustomers,proof:renderProof,upload:()=>{},accounts:renderAccounts}[p]||(()=>{}))()}
-function renderAll(){["command","overview","sales","trends","customers","proof"].forEach(renderPage)}
+
+async function renderPersonalOverview(){
+ if(activeAccess.role!=="sales")return;
+ const owner=activeAccess.sales,monthNow=new Date().toISOString().slice(0,7);
+ $("personalOverviewMonth").textContent=new Date(monthNow+"-01T00:00:00").toLocaleDateString("en-US",{month:"long",year:"numeric"}).toUpperCase();
+ let monthly=new Map();
+ (state.snapshots||[]).forEach(snap=>{
+  const m=snap.reportMonth||snap.report_month;if(!m)return;
+  const row=(snap.sales||[]).find(x=>sameSales(x.sales,owner));if(!row)return;
+  monthly.set(m,{month:m,commission:Number(row.activationBonus??row.eligible??0)+Number(row.lotBonus||0)});
+ });
+ const currentRow=saleData().find(x=>sameSales(x.sales,owner));
+ if(currentRow&&!monthly.has(state.summary.reportMonth||"")){const m=state.summary.reportMonth;if(m)monthly.set(m,{month:m,commission:Number(currentRow.activationBonus??currentRow.eligible??0)+Number(currentRow.lotBonus||0)})}
+ const history=[...monthly.values()].sort((a,b)=>a.month.localeCompare(b.month)).slice(-8);
+ const latest=history.at(-1),prev=history.at(-2),currentCommission=latest?.commission??(currentRow?Number(currentRow.activationBonus??currentRow.eligible??0)+Number(currentRow.lotBonus||0):0);
+ const change=prev&&prev.commission?((currentCommission-prev.commission)/prev.commission*100):null;
+ $("personalOverviewKpis").innerHTML=[
+  moneyMetric("Monthly Commission",idr(currentCommission),latest?latest.month:"No monthly report imported","$","#24a27c"),
+  moneyMetric("Commission in USD",usd(currentCommission),"Activation + trading lot commission","↗","#6684df"),
+  moneyMetric("Month-on-Month",change===null?"—":(change>=0?"+":"")+fmt(change,1)+"%",prev?"Compared with previous month":"No previous month data","⌁","#9b77d2")
+ ].join("");
+ const max=Math.max(1,...history.map(x=>x.commission));
+ $("personalCommissionChart").innerHTML=history.length?`<div class="personal-commission-bars">${history.map(x=>`<div class="personal-commission-col"><b>${idr(x.commission).replace("Rp ","")}</b><div class="bar" style="height:${Math.max(2,x.commission/max*125)}px"></div><small>${new Date(x.month+"-01T00:00:00").toLocaleDateString("en-US",{month:"short",year:"2-digit"})}</small></div>`).join("")}</div>`:'<div class="empty">Monthly commission chart will appear when monthly performance data is imported.</div>';
+ $("personalCommissionTable").innerHTML=history.length?`<table class="data-table"><thead><tr><th>Month</th><th>Commission (USD)</th><th>Commission (IDR)</th><th>Change</th></tr></thead><tbody>${history.map((x,i)=>{const p=history[i-1],c=p&&p.commission?((x.commission-p.commission)/p.commission*100):null;return `<tr><td><b>${new Date(x.month+"-01T00:00:00").toLocaleDateString("en-US",{month:"long",year:"numeric"})}</b></td><td class="num">${usd(x.commission)}</td><td class="num">${idr(x.commission)}</td><td class="num">${c===null?"—":(c>=0?"+":"")+fmt(c,1)+"%"}</td></tr>`}).join("")}</tbody></table>`:'<div class="empty">No commission history available yet.</div>';
+ // Refresh this Sales user's shared workflow submissions for the current month.
+ try{
+  await wfRefreshMyMonthCloud(monthNow,owner);
+ }catch(e){console.warn("Personal workflow reminders could not refresh:",e.message)}
+ const weeks=[1,2,3,4,5],currentWeek=Math.min(5,Math.ceil(new Date().getDate()/7));
+ const entries=weeks.map(w=>({week:w,d:wfGet(monthNow,owner,String(w))})).filter(x=>x.d);
+ let reminders=[];
+ if(!wfGet(monthNow,owner,String(currentWeek)))reminders.push({title:`Submit Week ${currentWeek} Weekly Workflow`,detail:"Your weekly report has not been submitted yet.",status:"pending"});
+ entries.forEach(({week,d})=>{
+  if(d.edm==="pending"&&week<=currentWeek)reminders.push({title:`Complete EDM Task · Week ${week}`,detail:"One EDM task is expected each week.",status:"pending"});
+  [...(d.problems||[]),...(d.suggestions||[])].forEach(it=>{if(it.status!=="solved")reminders.push({title:it.status==="waiting"?"Waiting for Response":"Needs Further Check",detail:`Week ${week} · ${it.description?.replace(/<[^>]*>/g," ").slice(0,100)||"Workflow item"}`,status:"pending"})});
+ });
+ $("personalPendingCount").textContent=reminders.length+" PENDING";
+ $("personalTaskReminders").innerHTML=reminders.length?reminders.map(r=>`<div class="personal-reminder"><i class="pr-dot"></i><div><strong>${wfEsc(r.title)}</strong><small>${wfEsc(r.detail)}</small></div></div>`).join(""):'<div class="empty">You are all caught up. No pending workflow reminders.</div>';
+ const latestEntry=entries.sort((a,b)=>b.week-a.week)[0]?.d;
+ $("personalWorkflowSnapshot").innerHTML=latestEntry?`<div class="workflow-grid">${[
+  ["Referral Engagement",`${fmt(latestEntry.referralContacted)} / ${fmt(latestEntry.referralExisting)}`],
+  ["Active Deposit",fmt(latestEntry.referralActive||0)],
+  ["Not Confirmed Remaining",fmt(latestEntry.notConfirmed)],
+  ["Call Progression",`${fmt(latestEntry.called)} / ${fmt(latestEntry.assignmentTotal)}`],
+  ["EDM Tasks",`${entries.filter(x=>x.d.edm==="done").length}/4`]
+ ].map(([k,v])=>`<div class="workflow-card"><div class="wf-label">${k}</div><div class="wf-value">${v}</div><div class="wf-sub">Latest: Week ${entries.sort((a,b)=>b.week-a.week)[0].week}</div></div>`).join("")}</div>`:'<div class="empty">Submit your first weekly workflow to see your progress here.</div>';
+}
+function renderPage(p){({command:renderCommandCenter,overview:renderOverview,"personal-overview":renderPersonalOverview,sales:renderSales,trends:renderTrends,customers:renderCustomers,proof:renderProof,upload:()=>{},accounts:renderAccounts}[p]||(()=>{}))()}
+function renderAll(){["command","overview","personal-overview","sales","trends","customers","proof"].forEach(renderPage)}
 function setTrendTab(tab){["daily","monthly","quarterly","annual"].forEach(t=>$("trend-"+t).classList.toggle("hidden",t!==tab));document.querySelectorAll("#trendTabs button").forEach(b=>{b.classList.toggle("secondary",b.dataset.trend===tab);b.classList.toggle("soft",b.dataset.trend!==tab)})}
 const RESPONSE_KEY="retention_response_snapshots_v1";
 function getResponseSnapshots(){try{return JSON.parse(localStorage.getItem(RESPONSE_KEY)||"[]")}catch(e){return []}}
@@ -1089,7 +1283,7 @@ function renderResponseTimes(){let snaps=getResponseSnapshots().sort((a,b)=>b.as
 let responseTrendPeriod="daily";
 function renderResponsePeriodTables(snaps){let keyFn=d=>responseTrendPeriod==="daily"?d.toISOString().slice(0,10):responseTrendPeriod==="monthly"?d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0"):responseTrendPeriod==="quarterly"?d.getFullYear()+" Q"+(Math.floor(d.getMonth()/3)+1):String(d.getFullYear());let map={};snaps.forEach(s=>{let d=new Date(s.asOf+"T00:00:00"),k=keyFn(d);if(!map[k]||s.asOf>map[k].asOf||(s.asOf===map[k].asOf&&s.importedAt>map[k].importedAt))map[k]=s});let data=Object.entries(map).sort((a,b)=>b[0].localeCompare(a[0]));$("responsePeriodHistory").innerHTML=data.length?`<table class="data-table"><thead><tr><th>Period</th><th>Latest Data Date</th><th>Sales</th><th>Inside Avg.</th><th>Inside Replied</th><th>Outside Avg.</th><th>Outside Replied</th></tr></thead><tbody>${data.map(([k,s])=>{let rows=responseVisibleRows(s),inside=responseMetrics(rows,"inside"),outside=responseMetrics(rows,"outside");return `<tr><td><b>${k}</b></td><td>${s.asOf}</td><td>${rows.length}</td><td>${fmtResponseTime(inside.avgMinutes)}</td><td>${inside.replied.toLocaleString()}</td><td>${fmtResponseTime(outside.avgMinutes)}</td><td>${outside.replied.toLocaleString()}</td></tr>`}).join("")}</tbody></table>`:'<div class="empty">No response-time snapshots for this period.</div>';document.querySelectorAll("#responseTrendTabs button").forEach(b=>{b.classList.toggle("secondary",b.dataset.responsePeriod===responseTrendPeriod);b.classList.toggle("soft",b.dataset.responsePeriod!==responseTrendPeriod)})}
 document.getElementById("responseTrendTabs").addEventListener("click",e=>{let b=e.target.closest("button[data-response-period]");if(b){responseTrendPeriod=b.dataset.responsePeriod;renderResponseTimes()}})
-function saveResponsePaste(){try{if(activeAccess.role!=="leader"){alert("Only Leader can paste response-time data.");return}let asOf=$("responseAsOf").value,raw=$("responsePaste").value.trim(),selectedKind=$("responseCategory").value;if(!asOf||!raw){$("responsePasteStatus").textContent="Choose a data date and paste the rows first.";return}let lines=raw.split(/\r?\n/).filter(x=>x.trim()),parsed=[],bad=[],sourcePeriods=new Set(),incomingKinds=new Set();let parseCount=v=>{let n=Number(String(v??"").replace(/[, ]/g,""));return Number.isFinite(n)&&n>=0&&Number.isInteger(n)?n:NaN};let classify=v=>{let x=String(v||"").trim().toLowerCase();if(x.includes("非工作")||x.includes("outside")||x.includes("non-working")||x.includes("non working"))return "outside";if(x.includes("工作时间")||x.includes("inside")||x.includes("working hours")||x==="working")return "inside";return null};lines.forEach((line,i)=>{let c=line.includes("\t")?line.split("\t"):line.trim().split(/\s{2,}/);c=c.map(v=>String(v??"").trim());if(i===0&&(/sales|name|owner|销售/i.test(c.join(" "))||/^no$/i.test(c[0]||"")))return;if(c.length>=7){let sales=c[1],sid=c[2],sourcePeriod=c[3],kind=classify(c[4]),replied=parseCount(c[5]),avgMinutes=parseResponseMinutes(c[6]);if(!sales||!kind||!Number.isFinite(replied)||!Number.isFinite(avgMinutes)||avgMinutes<0){bad.push(i+1);return}if(sourcePeriod)sourcePeriods.add(sourcePeriod);if(kind===selectedKind){incomingKinds.add(kind);parsed.push({sales,sid,sourcePeriod,kind,replied,avgMinutes})}return}if(c.length>=3){let sales=c[0],avgMinutes=parseResponseMinutes(c[1]),replied=parseCount(c[2]);if(!sales||!Number.isFinite(avgMinutes)||avgMinutes<0||!Number.isFinite(replied)){bad.push(i+1);return}incomingKinds.add(selectedKind);parsed.push({sales,kind:selectedKind,replied,avgMinutes});return}bad.push(i+1)});if(bad.length||!parsed.length){$("responsePasteStatus").textContent=bad.length?"Could not read row(s): "+bad.join(", ")+". Check the original 7-column format.":"No rows matched "+(selectedKind==="inside"?"Inside Working Hours":"Outside Working Hours")+". Check the dropdown and pasted category.";return}let grouped=new Map();parsed.forEach(r=>{let key=norm(canonicalSales(r.sales));if(!grouped.has(key))grouped.set(key,{sales:salesShort(r.sales),inside:{weighted:0,replied:0},outside:{weighted:0,replied:0}});let g=grouped.get(key)[r.kind];g.weighted+=r.avgMinutes*r.replied;g.replied+=r.replied});let incoming=[...grouped.values()].map(g=>({sales:g.sales,inside:{avgMinutes:g.inside.replied?g.inside.weighted/g.inside.replied:0,replied:g.inside.replied},outside:{avgMinutes:g.outside.replied?g.outside.weighted/g.outside.replied:0,replied:g.outside.replied}}));let snaps=getResponseSnapshots(),existing=snaps.findIndex(x=>x.asOf===asOf),rows=incoming;if(existing>=0){let old=snaps[existing],merged=new Map((old.rows||[]).map(r=>[r.sales.toLowerCase(),JSON.parse(JSON.stringify(r))]));incoming.forEach(r=>{let k=r.sales.toLowerCase(),prior=merged.get(k)||{sales:r.sales,inside:{avgMinutes:0,replied:0},outside:{avgMinutes:0,replied:0}};if(incomingKinds.has("inside"))prior.inside=r.inside;if(incomingKinds.has("outside"))prior.outside=r.outside;merged.set(k,prior)});rows=[...merged.values()]}let snap={asOf,period:$("responsePeriod").value,sourcePeriod:[...new Set([...(existing>=0?[snaps[existing].sourcePeriod||""]:[]),...sourcePeriods])].filter(Boolean).join(", ")||"legacy 3-column",importedAt:new Date().toISOString(),rows};if(existing>=0)snaps.splice(existing,1);snaps.push(snap);setResponseSnapshots(snaps);$("responsePasteStatus").textContent="SUCCESS: "+parsed.length+" rows saved for "+(selectedKind==="inside"?"Inside Working Hours":"Outside Working Hours")+". "+(existing>=0?"Merged with the existing date; the other category was kept. ":"New date snapshot created. ")+"Total "+rows.length+" sales summaries."; $("responsePaste").value="";renderResponseTimes()}catch(e){$("responsePasteStatus").textContent="Could not save: "+e.message}}
+function saveResponsePaste(){try{if(activeAccess.role!=="leader"){alert("Only Leader can paste response-time data.");return}let asOf=$("responseAsOf").value,raw=$("responsePaste").value.trim(),selectedKind=$("responseCategory").value;if(!asOf||!raw){$("responsePasteStatus").textContent="Choose a data date and paste the rows first.";return}let lines=raw.split(/\r?\n/).filter(x=>x.trim()),parsed=[],bad=[],sourcePeriods=new Set(),incomingKinds=new Set();let parseCount=v=>{let n=Number(String(v??"").replace(/[, ]/g,""));return Number.isFinite(n)&&n>=0&&Number.isInteger(n)?n:NaN};let classify=v=>{let x=String(v||"").trim().toLowerCase();if(x.includes("非工作")||x.includes("outside")||x.includes("non-working")||x.includes("non working"))return "outside";if(x.includes("工作时间")||x.includes("inside")||x.includes("working hours")||x==="working")return "inside";return null};lines.forEach((line,i)=>{let c=line.includes("\t")?line.split("\t"):line.trim().split(/\s{2,}/);c=c.map(v=>String(v??"").trim());if(i===0&&(/sales|name|owner|销售/i.test(c.join(" "))||/^no$/i.test(c[0]||"")))return;if(c.length>=7){let sales=c[1],sid=c[2],sourcePeriod=c[3],kind=classify(c[4]),replied=parseCount(c[5]),avgMinutes=parseResponseMinutes(c[6]);if(!sales||!kind||!Number.isFinite(replied)||!Number.isFinite(avgMinutes)||avgMinutes<0){bad.push(i+1);return}if(sourcePeriod)sourcePeriods.add(sourcePeriod);incomingKinds.add(kind);parsed.push({sales,sid,sourcePeriod,kind,replied,avgMinutes});return}if(c.length>=3){let sales=c[0],avgMinutes=parseResponseMinutes(c[1]),replied=parseCount(c[2]);if(!sales||!Number.isFinite(avgMinutes)||avgMinutes<0||!Number.isFinite(replied)){bad.push(i+1);return}incomingKinds.add(selectedKind);parsed.push({sales,kind:selectedKind,replied,avgMinutes});return}bad.push(i+1)});if(bad.length||!parsed.length){$("responsePasteStatus").textContent=bad.length?"Could not read row(s): "+bad.join(", ")+". Check the original 7-column format.":"No rows matched "+(selectedKind==="inside"?"Inside Working Hours":"Outside Working Hours")+". Check the dropdown and pasted category.";return}let grouped=new Map();parsed.forEach(r=>{let key=norm(canonicalSales(r.sales));if(!grouped.has(key))grouped.set(key,{sales:salesShort(r.sales),inside:{weighted:0,replied:0},outside:{weighted:0,replied:0}});let g=grouped.get(key)[r.kind];g.weighted+=r.avgMinutes*r.replied;g.replied+=r.replied});let incoming=[...grouped.values()].map(g=>({sales:g.sales,inside:{avgMinutes:g.inside.replied?g.inside.weighted/g.inside.replied:0,replied:g.inside.replied},outside:{avgMinutes:g.outside.replied?g.outside.weighted/g.outside.replied:0,replied:g.outside.replied}}));let snaps=getResponseSnapshots(),existing=snaps.findIndex(x=>x.asOf===asOf),rows=incoming;if(existing>=0){let old=snaps[existing],merged=new Map((old.rows||[]).map(r=>[r.sales.toLowerCase(),JSON.parse(JSON.stringify(r))]));incoming.forEach(r=>{let k=r.sales.toLowerCase(),prior=merged.get(k)||{sales:r.sales,inside:{avgMinutes:0,replied:0},outside:{avgMinutes:0,replied:0}};if(incomingKinds.has("inside"))prior.inside=r.inside;if(incomingKinds.has("outside"))prior.outside=r.outside;merged.set(k,prior)});rows=[...merged.values()]}let snap={asOf,period:$("responsePeriod").value,sourcePeriod:[...new Set([...(existing>=0?[snaps[existing].sourcePeriod||""]:[]),...sourcePeriods])].filter(Boolean).join(", ")||"legacy 3-column",importedAt:new Date().toISOString(),rows};if(existing>=0)snaps.splice(existing,1);snaps.push(snap);setResponseSnapshots(snaps);$("responsePasteStatus").textContent="SUCCESS: "+parsed.length+" rows saved ("+[...incomingKinds].map(k=>k==="inside"?"Inside Working Hours":"Outside Working Hours").join(" + ")+"). "+(existing>=0?"Merged with the existing date; categories not included in this paste were kept. ":"New date snapshot created. ")+"Total "+rows.length+" sales summaries."; $("responsePaste").value="";renderResponseTimes()}catch(e){$("responsePasteStatus").textContent="Could not save: "+e.message}}
 $("saveResponseDataBtn").addEventListener("click",saveResponsePaste);
 function initResponseTimes(){let d=$("responseAsOf");if(d&&!d.value)d.value=new Date().toISOString().slice(0,10);renderResponseTimes()}
 
@@ -1099,10 +1293,14 @@ $("salesStatusSelect").addEventListener("change",renderSales);
 $("salesSubnav").addEventListener("click",e=>{let b=e.target.closest("button[data-sales-tab]");if(b)setSalesSubtab(b.dataset.salesTab)});
 ["wfMonth","wfSales","wfWeek"].forEach(id=>$(id).addEventListener("change",wfLoad));
 $("wfLoadBtn").addEventListener("click",wfLoad);$("wfSaveBtn").addEventListener("click",wfSave);
+["wfMonth","wfSales","wfWeek"].forEach(id=>$(id).addEventListener("change",()=>{if($("wfMonth").value&&$("wfSales").value)wfLoad()}));
 $("wfClearBtn").addEventListener("click",()=>{wfSetForm(null);$("wfSaveStatus").textContent="Form cleared. Saved entries are unchanged."});
-$("wfProblemImage").addEventListener("change",e=>wfHandleImage("problem",e.target.files[0]));
-$("wfSuggestionImage").addEventListener("change",e=>wfHandleImage("suggestion",e.target.files[0]));
-document.addEventListener("click",e=>{let b=e.target.closest("[data-remove-wf-image]");if(!b)return;let k=b.dataset.removeWfImage;if(k==="problem")wfProblemImageData="";else wfSuggestionImageData="";wfPreview(k,"","");});
+$("wfAddProblem").addEventListener("click",()=>wfAddItem("problem"));
+$("wfAddSuggestion").addEventListener("click",()=>wfAddItem("suggestion"));
+document.addEventListener("paste",wfPasteHandler);
+document.addEventListener("input",e=>{if(e.target.matches("#wfSubmissionPanel input"))wfRenderDiagrams()});
+document.addEventListener("change",e=>{if(e.target.id==="wfEdm")wfRenderDiagrams();const card=e.target.closest("[data-wf-card]");if(card&&e.target.matches("[data-wf-status]"))wfCaptureItems(card.dataset.wfCard)});
+document.addEventListener("click",e=>{const remove=e.target.closest("[data-wf-remove]");if(remove){const kind=remove.dataset.wfRemove,arr=kind==="problem"?wfProblemItems:wfSuggestionItems,index=Number(remove.closest("[data-wf-card]").dataset.wfIndex);arr.splice(index,1);wfRenderItems(kind,arr);return}const report=e.target.closest("[data-wf-report]");if(report)wfOpenReport(report.dataset.wfOwner,report.dataset.wfReport)});
 
 
 $("commandSalesFilter").addEventListener("change",renderCommandCenter);
@@ -1160,7 +1358,7 @@ function parseSystem(wb){
  let categories=STATUS.map(s=>({key:s.key,label:s.label,stage:s.stage,count:sales.reduce((a,x)=>a+num(x.categories[s.key]),0)}));
  let rewardGrid=sheetGrid(wb,["奖励明细-奖励明细","奖励明细"]),dailyMap={},customerAwardDates={},rewardDetails=[];
  if(rewardGrid){
-  let rh=rewardGrid[0].map(x=>String(x??"")),ri={sid:headerIndex(rh,["sid"]),sales:headerIndex(rh,["Sales_最近一次"]),date:headerIndex(rh,["统计日期"]),tag:headerIndex(rh,["联系充值交易标签"]),lot:headerIndex(rh,["奖励手数"]),lotBonus:headerIndex(rh,["奖励金额_充值交易手数"]),activationBonus:headerIndex(rh,["奖励金额_充值交易人数"])},curSid="";
+  let rh=rewardGrid[0].map(x=>String(x??"")),ri={sid:headerIndex(rh,["sid"]),sales:headerIndex(rh,["Sales","Sales_最近一次"]),date:headerIndex(rh,["统计日期"]),tag:headerIndex(rh,["联系充值交易标签"]),lot:headerIndex(rh,["奖励手数"]),lotBonus:headerIndex(rh,["奖励金额_充值交易手数"]),activationBonus:headerIndex(rh,["奖励金额_充值交易人数"])},curSid="";
   for(let r of rewardGrid.slice(1)){
    let v=k=>ri[k]>=0?r[ri[k]]:null,rawSid=v("sid");
    if(rawSid!==null&&rawSid!==""&&String(rawSid).toLowerCase()!=="total")curSid=String(rawSid);
@@ -1178,7 +1376,7 @@ function parseSystem(wb){
  let exportGrid=sheetGrid(wb,["导出","Export"]),customers=[];
  if(exportGrid){
   let eh=exportGrid[0].map(x=>String(x??"")),ei={
-   sid:headerIndex(eh,["sid"]),country:headerIndex(eh,["国家归属"]),sales:headerIndex(eh,["Sales_最近一次"]),
+   sid:headerIndex(eh,["sid"]),country:headerIndex(eh,["国家归属"]),sales:headerIndex(eh,["Sales","Sales_最近一次"]),
    assigned:headerIndex(eh,["sid最近分配时间"]),contactTime:headerIndex(eh,["Contacted Time"]),
    contactStatus:headerIndex(eh,["是否已联系上"]),depositStatus:headerIndex(eh,["当月是否充值"]),
    depDate:headerIndex(eh,["充提日期"]),tradeDate:headerIndex(eh,["开仓日期"]),
@@ -1595,11 +1793,11 @@ async function enterAccess(){
   if(role==="sales"&&!owner)throw new Error("Your Sales profile has no assigned sales name. Please contact the Leader.");
   activeAccess={role,sales:owner};
   $("accessGate").classList.add("access-hidden");
-  $("accessPill").textContent=role==="leader"?"LEADER ACCESS":"SALES ACCESS · "+owner.toUpperCase();document.querySelectorAll("#salesSubmenu [data-sales-tab='performance']").forEach(b=>b.lastChild.textContent=role==="leader"?"Sales Performance":"My Performance");$("fxRateWrap").classList.toggle("access-hidden",role!=="leader");if(role==="leader")await loadFxRate();
+  $("accessPill").textContent=role==="leader"?"LEADER ACCESS":"SALES ACCESS · "+owner.toUpperCase();document.querySelectorAll("#salesSubmenu [data-sales-tab='performance']").forEach(b=>b.lastChild.textContent=role==="leader"?"Sales Performance":"My Performance");$("fxRateWrap").classList.toggle("access-hidden",role!=="leader");await loadFxRate();
   $("salesPageHeading").textContent=role==="leader"?"Sales Performance":"My Dashboard";
   $("salesPageSubheading").textContent=role==="leader"?"Review each sales owner's active customers, status movement and commission in one place.":"Your personal workspace: performance, activity progress, targets and commission.";
   const navs=[...document.querySelectorAll(".sidebar button[data-page]")];
-  navs.forEach(b=>{const allowed=role==="leader"||["sales","sales-workflow","trends"].includes(b.dataset.page);b.classList.toggle("access-hidden",!allowed)});
+  navs.forEach(b=>{const allowed=role==="leader"?!["personal-overview"].includes(b.dataset.page):["personal-overview","sales","sales-workflow","trends"].includes(b.dataset.page);b.classList.toggle("access-hidden",!allowed)});
   ["#trendTabs","#trend-daily","#trend-monthly","#trend-quarterly","#trend-annual"].forEach(sel=>{let el=document.querySelector(sel);if(el)el.classList.remove("access-hidden")});
   $("wfTeamPanel").classList.toggle("access-hidden",role!=="leader");
   $("wfSubmissionPanel").classList.toggle("access-hidden",role==="leader");
@@ -1610,13 +1808,13 @@ async function enterAccess(){
    salesSelect.value=encodeURIComponent(owner);salesSelect.disabled=true;
    wfFillSales();wfSales.value=owner;wfSales.disabled=true;
    document.querySelectorAll("#salesPerformanceTab .note").forEach(n=>n.classList.add("access-hidden"));
-   navigate("sales");setSalesSubtab("performance");
+   navigate("personal-overview");setSalesSubtab("performance");
   }else{
    salesSelect.disabled=false;wfSales.disabled=false;
    document.querySelectorAll("#salesPerformanceTab .note").forEach(n=>n.classList.remove("access-hidden"));
    navigate("command");
   }
-  status.textContent="Signed in.";renderAll();await wfRefreshTeamCloud($("wfMonth").value);wfRender();renderResponseTimes();
+  status.textContent="Signed in.";renderAll();if(role==="sales")await wfLoad();await wfRefreshTeamCloud($("wfMonth").value);wfRender();renderResponseTimes();
  }catch(e){
   try{await supabaseClient.auth.signOut()}catch(_){}
   status.textContent=e.message||"Sign-in failed. Check your account details.";
@@ -1681,11 +1879,11 @@ async function init(){
   const {data:{session}}=await supabaseClient.auth.getSession();
   if(session){$("loginStatus").textContent="Session found. Re-authenticating dashboard access…";const {data:profile}=await supabaseClient.from("profiles").select("id,role,sales_name,is_active").eq("id",session.user.id).maybeSingle();if(profile&&profile.is_active!==false){
    // Reuse the authenticated session without asking the user to enter credentials again.
-   const role=profile.role==="leader"?"leader":"sales",owner=salesShort(profile.sales_name||"");activeAccess={role,sales:salesShort(owner)};$("fxRateWrap").classList.toggle("access-hidden",role!=="leader");if(role==="leader")await loadFxRate();
-   $("accessGate").classList.add("access-hidden");$("accessPill").textContent=role==="leader"?"LEADER ACCESS":"SALES ACCESS · "+owner.toUpperCase();$("fxRateWrap").classList.toggle("access-hidden",role!=="leader");if(role==="leader")await loadFxRate();$("salesPageHeading").textContent=role==="leader"?"Sales Performance":"My Dashboard";$("salesPageSubheading").textContent=role==="leader"?"Review each sales owner's active customers, status movement and commission in one place.":"Your personal dashboard: customer progress, activation, targets and commission.";
-   document.querySelectorAll(".sidebar button[data-page]").forEach(b=>b.classList.toggle("access-hidden",role!=="leader"&&!["sales","sales-workflow","trends"].includes(b.dataset.page)));
+   const role=profile.role==="leader"?"leader":"sales",owner=salesShort(profile.sales_name||"");activeAccess={role,sales:salesShort(owner)};$("fxRateWrap").classList.toggle("access-hidden",role!=="leader");await loadFxRate();
+   $("accessGate").classList.add("access-hidden");$("accessPill").textContent=role==="leader"?"LEADER ACCESS":"SALES ACCESS · "+owner.toUpperCase();$("fxRateWrap").classList.toggle("access-hidden",role!=="leader");await loadFxRate();$("salesPageHeading").textContent=role==="leader"?"Sales Performance":"My Dashboard";$("salesPageSubheading").textContent=role==="leader"?"Review each sales owner's active customers, status movement and commission in one place.":"Your personal dashboard: customer progress, activation, targets and commission.";
+   document.querySelectorAll(".sidebar button[data-page]").forEach(b=>b.classList.toggle("access-hidden",role==="leader"?b.dataset.page==="personal-overview":!["personal-overview","sales","sales-workflow","trends"].includes(b.dataset.page)));
    ["#trendTabs","#trend-daily","#trend-monthly","#trend-quarterly","#trend-annual"].forEach(sel=>{let el=document.querySelector(sel);if(el)el.classList.remove("access-hidden")});$("wfTeamPanel").classList.toggle("access-hidden",role!=="leader");$("wfSubmissionPanel").classList.toggle("access-hidden",role==="leader");document.querySelector("#page-sales .pagehead .filters").classList.toggle("access-hidden",role==="sales");
-   if(role==="sales"){ $("salesStatusSelect").value=encodeURIComponent(owner);$("salesStatusSelect").disabled=true;wfFillSales();$("wfSales").value=owner;$("wfSales").disabled=true;navigate("sales");setSalesSubtab("performance");}else navigate("command");renderAll();await wfRefreshTeamCloud($("wfMonth").value);wfRender();renderResponseTimes();
+   if(role==="sales"){ $("salesStatusSelect").value=encodeURIComponent(owner);$("salesStatusSelect").disabled=true;wfFillSales();$("wfSales").value=owner;$("wfSales").disabled=true;navigate("personal-overview");setSalesSubtab("performance");}else navigate("command");renderAll();await wfRefreshTeamCloud($("wfMonth").value);wfRender();renderResponseTimes();
   }else{await supabaseClient.auth.signOut()}}
  }
 }
